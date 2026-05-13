@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #fff6df;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(244, 197, 66, 0.28), transparent 30rem),
+    radial-gradient(circle at 90% 15%, rgba(95, 166, 66, 0.18), transparent 28rem),
+    linear-gradient(180deg, #fff6df 0%, #f7f0df 48%, #eef6df 100%);
+}
+
+button {
+  font: inherit;
+}
+
+.farm-pattern {
+  background-image:
+    linear-gradient(45deg, rgba(31, 79, 45, 0.08) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(31, 79, 45, 0.08) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255, 246, 223, 0.55) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255, 246, 223, 0.55) 75%);
+  background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+  background-size: 24px 24px;
+}
+
+.camera-noise {
+  opacity: 0.2;
+  background-image:
+    repeating-radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.45) 0 1px, transparent 1px 5px),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.09) 0 1px, transparent 1px 6px);
+  animation: noise-shift 1.2s steps(2) infinite;
+}
+
+@keyframes noise-shift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-1%, 1%, 0);
+  }
+  100% {
+    transform: translate3d(1%, -1%, 0);
+  }
+}
+
+@media (display-mode: standalone) {
+  body {
+    overscroll-behavior-y: contain;
+  }
+}
