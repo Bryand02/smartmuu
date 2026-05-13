@@ -1,0 +1,8 @@
+node_modules
+dist
+.git
+*.log
+smartmuu-debug.png
+smartmuu-fixed.png
+.env
+.env.*

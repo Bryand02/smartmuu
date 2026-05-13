@@ -1,0 +1,7 @@
+services:
+  smartmuu:
+    build: .
+    container_name: smartmuu
+    ports:
+      - "8080:80"
+    restart: unless-stopped
