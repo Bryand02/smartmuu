@@ -1,0 +1,346 @@
+<svg width="1510" height="2980" viewBox="0 0 1510 2980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="screenShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#153528" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .boardTitle { font: 700 40px Inter, Arial, sans-serif; fill: #173D31; }
+      .boardBody { font: 400 18px Inter, Arial, sans-serif; fill: #64786D; }
+      .screenLabel { font: 700 15px Inter, Arial, sans-serif; fill: #2F7D32; letter-spacing: 1.6px; }
+      .h1 { font: 700 30px Inter, Arial, sans-serif; fill: #173D31; }
+      .h2 { font: 700 21px Inter, Arial, sans-serif; fill: #173D31; }
+      .body { font: 400 14px Inter, Arial, sans-serif; fill: #63776D; }
+      .bodyDark { font: 500 14px Inter, Arial, sans-serif; fill: #173D31; }
+      .small { font: 500 12px Inter, Arial, sans-serif; fill: #63776D; }
+      .smallBold { font: 700 11px Inter, Arial, sans-serif; fill: #63776D; letter-spacing: .7px; }
+      .button { font: 700 15px Inter, Arial, sans-serif; fill: #FFFFFF; }
+      .buttonDark { font: 700 15px Inter, Arial, sans-serif; fill: #173D31; }
+      .metric { font: 700 18px Inter, Arial, sans-serif; fill: #173D31; }
+      .nav { font: 600 10px Inter, Arial, sans-serif; fill: #64786D; }
+      .navActive { font: 700 10px Inter, Arial, sans-serif; fill: #2F7D32; }
+    </style>
+    <symbol id="phoneBase" viewBox="0 0 390 844">
+      <rect width="390" height="844" rx="34" fill="#FFFFFF" stroke="#D9DED5" stroke-width="2" filter="url(#screenShadow)"/>
+      <rect x="146" y="12" width="98" height="26" rx="13" fill="#173D31"/>
+      <text x="24" y="30" style="font:600 12px Arial;fill:#173D31">9:41</text>
+      <path d="M335 25h18M335 21h12M335 17h6" stroke="#173D31" stroke-width="2" stroke-linecap="round"/>
+      <rect x="360" y="17" width="16" height="10" rx="3" stroke="#173D31" stroke-width="2"/>
+      <rect x="376" y="20" width="2" height="4" rx="1" fill="#173D31"/>
+    </symbol>
+    <symbol id="logo" viewBox="0 0 110 36">
+      <rect width="36" height="36" rx="11" fill="#2F7D32"/>
+      <path d="M10 24C12 14 22 9 27 10C26 20 20 26 10 24Z" fill="#F4C542"/>
+      <text x="46" y="25" style="font:700 20px Inter,Arial;fill:#173D31">SmartMuu</text>
+    </symbol>
+    <symbol id="back" viewBox="0 0 24 24">
+      <path d="M15 5L8 12L15 19" stroke="#173D31" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="bottomNav" viewBox="0 0 350 62">
+      <rect width="350" height="62" rx="20" fill="#FAF8F0" stroke="#ECE9DD"/>
+      <circle cx="36" cy="22" r="9" stroke="#64786D" stroke-width="2"/>
+      <text x="19" y="49" class="nav">Inicio</text>
+      <path d="M98 27l8-15 8 15H98Z" stroke="#64786D" stroke-width="2"/>
+      <text x="84" y="49" class="nav">Explorar</text>
+      <rect x="168" y="14" width="18" height="16" rx="3" stroke="#2F7D32" stroke-width="2"/>
+      <text x="150" y="49" class="navActive">Mi Granja</text>
+      <rect x="247" y="15" width="20" height="14" rx="3" stroke="#64786D" stroke-width="2"/>
+      <text x="240" y="49" class="nav">Camaras</text>
+      <circle cx="321" cy="20" r="9" stroke="#64786D" stroke-width="2"/>
+      <text x="307" y="49" class="nav">Perfil</text>
+    </symbol>
+  </defs>
+
+  <rect width="1510" height="2980" fill="#F6F4EC"/>
+  <text x="70" y="60" class="screenLabel">SMARTMUU / WIREFRAMES LOW-FIDELITY</text>
+  <text x="70" y="108" class="boardTitle">Compra y apadrinamiento del primer animal</text>
+  <text x="70" y="140" class="boardBody">9 pantallas mobile-first para importar en Figma y conectar como prototipo.</text>
+
+  <!-- Screen labels row 1 -->
+  <text x="70" y="194" class="screenLabel">01  INICIO / LANDING</text>
+  <text x="560" y="194" class="screenLabel">02  CATALOGO DE ACTIVOS</text>
+  <text x="1050" y="194" class="screenLabel">03  DETALLE GALLINA</text>
+
+  <!-- Screen 1 -->
+  <g transform="translate(70 220)">
+    <use href="#phoneBase" width="390" height="844"/>
+    <use href="#logo" x="24" y="62" width="110" height="36"/>
+    <rect x="294" y="64" width="70" height="34" rx="17" fill="#E8F2E3"/>
+    <text x="312" y="86" class="smallBold" fill="#2F7D32">APP</text>
+    <text x="24" y="150" class="screenLabel">GRANJA REAL CONECTADA</text>
+    <text x="24" y="194" class="h1">Tu granja real,</text>
+    <text x="24" y="229" class="h1">desde cualquier lugar</text>
+    <text x="24" y="263" class="body">Compra o apadrina animales reales y</text>
+    <text x="24" y="285" class="body">sigue su produccion desde la app.</text>
+    <rect x="24" y="318" width="342" height="206" rx="22" fill="#E8F2E3"/>
+    <rect x="46" y="341" width="298" height="160" rx="18" stroke="#BFCFBC" stroke-width="2" stroke-dasharray="8 6"/>
+    <circle cx="195" cy="407" r="40" fill="#FFFFFF"/>
+    <path d="M178 419c13 10 25 10 34 0M180 397h2M208 397h2" stroke="#2F7D32" stroke-width="4" stroke-linecap="round"/>
+    <text x="126" y="480" class="smallBold">IMAGEN FINCA + ANIMAL</text>
+    <rect x="24" y="552" width="342" height="52" rx="15" fill="#2F7D32"/>
+    <text x="117" y="584" class="button">Comprar mi primer animal</text>
+    <rect x="24" y="616" width="342" height="52" rx="15" fill="#FFFFFF" stroke="#C8D2C7" stroke-width="2"/>
+    <text x="140" y="648" class="buttonDark">Explorar granja</text>
+    <text x="24" y="710" class="smallBold">BENEFICIOS</text>
+    <rect x="24" y="730" width="104" height="70" rx="14" fill="#FAF8F0"/>
+    <rect x="143" y="730" width="104" height="70" rx="14" fill="#FAF8F0"/>
+    <rect x="262" y="730" width="104" height="70" rx="14" fill="#FAF8F0"/>
+    <text x="42" y="769" class="small">Reales</text>
+    <text x="159" y="769" class="small">Camaras</text>
+    <text x="282" y="769" class="small">Sensores</text>
+  </g>
+
+  <!-- Screen 2 -->
+  <g transform="translate(560 220)">
+    <use href="#phoneBase" width="390" height="844"/>
+    <use href="#back" x="22" y="68" width="24" height="24"/>
+    <text x="58" y="86" class="h2">Explorar activos</text>
+    <rect x="310" y="62" width="55" height="38" rx="12" fill="#FAF8F0"/>
+    <text x="324" y="86" class="smallBold">FILTRO</text>
+    <text x="24" y="137" class="h2">Encuentra tu primer activo</text>
+    <text x="24" y="163" class="body">Activos reales disponibles en finca</text>
+
+    <rect x="24" y="190" width="342" height="183" rx="18" fill="#FFFFFF" stroke="#2F7D32" stroke-width="2"/>
+    <rect x="40" y="208" width="92" height="94" rx="14" fill="#F8EBC4"/>
+    <rect x="53" y="221" width="66" height="68" rx="10" stroke="#CBAA41" stroke-dasharray="6 5"/>
+    <text x="150" y="231" class="smallBold">RIESGO BAJO</text>
+    <text x="150" y="257" class="h2">Gallina ponedora</text>
+    <text x="150" y="283" class="metric">$120.000 COP</text>
+    <text x="150" y="305" class="small">$35.000/mes  |  20-25 huevos</text>
+    <rect x="40" y="321" width="310" height="38" rx="12" fill="#2F7D32"/>
+    <text x="131" y="345" class="button">Comprar / Apadrinar</text>
+
+    <rect x="24" y="391" width="342" height="166" rx="18" fill="#FFFFFF" stroke="#E2E4DA"/>
+    <rect x="40" y="408" width="92" height="90" rx="14" fill="#EBE5D8"/>
+    <text x="150" y="431" class="smallBold">RIESGO MEDIO</text>
+    <text x="150" y="457" class="h2">Ternero</text>
+    <text x="150" y="482" class="metric">$1.800.000 COP</text>
+    <text x="150" y="504" class="small">$180.000/mes</text>
+    <rect x="40" y="514" width="310" height="30" rx="10" fill="#FAF8F0"/>
+    <text x="145" y="534" class="small">Ver detalle</text>
+
+    <rect x="24" y="575" width="342" height="166" rx="18" fill="#FFFFFF" stroke="#E2E4DA"/>
+    <rect x="40" y="592" width="92" height="90" rx="14" fill="#E8F2E3"/>
+    <text x="150" y="615" class="smallBold">RIESGO MEDIO</text>
+    <text x="150" y="641" class="h2">Parcela de maiz</text>
+    <text x="150" y="666" class="metric">$250.000 COP</text>
+    <text x="150" y="688" class="small">$70.000/mes</text>
+  </g>
+
+  <!-- Screen 3 -->
+  <g transform="translate(1050 220)">
+    <use href="#phoneBase" width="390" height="844"/>
+    <use href="#back" x="22" y="68" width="24" height="24"/>
+    <text x="58" y="86" class="h2">Gallina ponedora</text>
+    <rect x="24" y="118" width="342" height="204" rx="22" fill="#F8EBC4"/>
+    <rect x="47" y="142" width="296" height="155" rx="16" stroke="#CBAA41" stroke-width="2" stroke-dasharray="8 6"/>
+    <circle cx="195" cy="203" r="40" fill="#FFFFFF"/>
+    <text x="126" y="272" class="smallBold">FOTO GALLINA REAL</text>
+    <text x="24" y="361" class="h1" style="font-size:25px">Gallina ponedora</text>
+    <text x="24" y="389" class="body">Produccion frecuente y trazable</text>
+    <rect x="24" y="418" width="164" height="67" rx="14" fill="#FAF8F0"/>
+    <rect x="202" y="418" width="164" height="67" rx="14" fill="#FAF8F0"/>
+    <text x="38" y="442" class="smallBold">PRECIO INICIAL</text>
+    <text x="38" y="469" class="metric">$120.000</text>
+    <text x="216" y="442" class="smallBold">MENSUALIDAD</text>
+    <text x="216" y="469" class="metric">$35.000</text>
+    <rect x="24" y="499" width="164" height="67" rx="14" fill="#FAF8F0"/>
+    <rect x="202" y="499" width="164" height="67" rx="14" fill="#E8F2E3"/>
+    <text x="38" y="523" class="smallBold">PRODUCCION</text>
+    <text x="38" y="550" class="bodyDark">20-25 huevos/mes</text>
+    <text x="216" y="523" class="smallBold">RIESGO</text>
+    <text x="216" y="550" class="bodyDark">Bajo</text>
+    <text x="24" y="607" class="smallBold">INCLUYE</text>
+    <rect x="24" y="625" width="104" height="54" rx="12" fill="#FAF8F0"/>
+    <rect x="143" y="625" width="104" height="54" rx="12" fill="#FAF8F0"/>
+    <rect x="262" y="625" width="104" height="54" rx="12" fill="#FAF8F0"/>
+    <text x="46" y="658" class="small">IoT</text>
+    <text x="159" y="658" class="small">Camara</text>
+    <text x="277" y="658" class="small">Reportes</text>
+    <rect x="24" y="720" width="342" height="54" rx="15" fill="#2F7D32"/>
+    <text x="108" y="753" class="button">Apadrinar esta gallina</text>
+  </g>
+
+  <!-- Row 2 -->
+  <text x="70" y="1134" class="screenLabel">04  REGISTRO / LOGIN</text>
+  <text x="560" y="1134" class="screenLabel">05  RESUMEN DE COMPRA</text>
+  <text x="1050" y="1134" class="screenLabel">06  PAGO SEGURO</text>
+
+  <!-- Screen 4 -->
+  <g transform="translate(70 1160)">
+    <use href="#phoneBase" width="390" height="844"/>
+    <use href="#back" x="22" y="68" width="24" height="24"/>
+    <text x="24" y="144" class="screenLabel">CREAR CUENTA</text>
+    <text x="24" y="184" class="h1">Empieza tu granja</text>
+    <text x="24" y="219" class="h1">SmartMuu</text>
+    <text x="24" y="252" class="body">Necesitamos tus datos para gestionar</text>
+    <text x="24" y="274" class="body">la trazabilidad de Lola.</text>
+    <text x="24" y="315" class="smallBold">NOMBRE COMPLETO</text>
+    <rect x="24" y="326" width="342" height="54" rx="13" fill="#FAF8F0" stroke="#DFE3D9"/>
+    <text x="42" y="359" class="body">Tu nombre</text>
+    <text x="24" y="414" class="smallBold">CORREO ELECTRONICO</text>
+    <rect x="24" y="425" width="342" height="54" rx="13" fill="#FAF8F0" stroke="#DFE3D9"/>
+    <text x="42" y="458" class="body">correo@email.com</text>
+    <text x="24" y="513" class="smallBold">CONTRASENA</text>
+    <rect x="24" y="524" width="342" height="54" rx="13" fill="#FAF8F0" stroke="#DFE3D9"/>
+    <text x="42" y="557" class="body">••••••••••••</text>
+    <rect x="24" y="611" width="20" height="20" rx="5" fill="#FFFFFF" stroke="#9AA99F" stroke-width="2"/>
+    <text x="56" y="626" class="bodyDark">Acepto terminos y condiciones</text>
+    <rect x="24" y="674" width="342" height="54" rx="15" fill="#2F7D32"/>
+    <text x="96" y="707" class="button">Crear cuenta y continuar</text>
+    <text x="88" y="775" class="body">Ya tienes cuenta?</text>
+    <text x="211" y="775" class="bodyDark">Iniciar sesion</text>
+  </g>
+
+  <!-- Screen 5 -->
+  <g transform="translate(560 1160)">
+    <use href="#phoneBase" width="390" height="844"/>
+    <use href="#back" x="22" y="68" width="24" height="24"/>
+    <text x="58" y="86" class="h2">Resumen</text>
+    <text x="24" y="142" class="h1" style="font-size:26px">Tu primer animal</text>
+    <rect x="24" y="172" width="342" height="106" rx="18" fill="#F8EBC4"/>
+    <rect x="42" y="191" width="68" height="68" rx="13" fill="#FFFFFF"/>
+    <text x="129" y="211" class="smallBold">APADRINAMIENTO</text>
+    <text x="129" y="237" class="h2">Gallina ponedora</text>
+    <text x="129" y="258" class="small">Individual / Lola</text>
+    <text x="24" y="326" class="smallBold">DETALLE DEL PAGO</text>
+    <text x="24" y="365" class="bodyDark">Precio inicial</text>
+    <text x="282" y="365" class="bodyDark">$120.000</text>
+    <text x="24" y="402" class="bodyDark">Mensualidad inicial</text>
+    <text x="291" y="402" class="bodyDark">$35.000</text>
+    <path d="M24 430H366" stroke="#DCE1D7" stroke-width="2"/>
+    <text x="24" y="470" class="h2">Pago de hoy</text>
+    <text x="255" y="470" class="h2">$155.000</text>
+    <rect x="24" y="510" width="342" height="80" rx="16" fill="#E8F2E3"/>
+    <text x="42" y="538" class="smallBold">PRODUCCION ESPERADA</text>
+    <text x="42" y="568" class="bodyDark">20-25 huevos/mes  |  Riesgo bajo</text>
+    <rect x="24" y="638" width="342" height="54" rx="15" fill="#2F7D32"/>
+    <text x="119" y="671" class="button">Continuar al pago</text>
+    <text x="80" y="738" class="small">Pago protegido y trazabilidad activa</text>
+  </g>
+
+  <!-- Screen 6 -->
+  <g transform="translate(1050 1160)">
+    <use href="#phoneBase" width="390" height="844"/>
+    <use href="#back" x="22" y="68" width="24" height="24"/>
+    <text x="58" y="86" class="h2">Pago seguro</text>
+    <text x="24" y="150" class="h1" style="font-size:26px">Selecciona metodo</text>
+    <text x="24" y="182" class="body">Elige como pagar tu apadrinamiento</text>
+    <rect x="24" y="223" width="342" height="62" rx="15" fill="#FFFFFF" stroke="#2F7D32" stroke-width="2"/>
+    <circle cx="51" cy="254" r="10" stroke="#2F7D32" stroke-width="2"/>
+    <circle cx="51" cy="254" r="5" fill="#2F7D32"/>
+    <text x="76" y="260" class="bodyDark">PSE</text>
+    <rect x="24" y="301" width="342" height="62" rx="15" fill="#FAF8F0" stroke="#DFE3D9"/>
+    <circle cx="51" cy="332" r="10" stroke="#9AA99F" stroke-width="2"/>
+    <text x="76" y="338" class="bodyDark">Tarjeta debito / credito</text>
+    <rect x="24" y="379" width="342" height="62" rx="15" fill="#FAF8F0" stroke="#DFE3D9"/>
+    <circle cx="51" cy="410" r="10" stroke="#9AA99F" stroke-width="2"/>
+    <text x="76" y="416" class="bodyDark">Nequi</text>
+    <rect x="24" y="457" width="342" height="62" rx="15" fill="#FAF8F0" stroke="#DFE3D9"/>
+    <circle cx="51" cy="488" r="10" stroke="#9AA99F" stroke-width="2"/>
+    <text x="76" y="494" class="bodyDark">Daviplata</text>
+    <rect x="24" y="566" width="342" height="105" rx="18" fill="#173D31"/>
+    <text x="42" y="603" style="font:700 11px Inter,Arial;fill:#C3D0C8;letter-spacing:.8px">TOTAL A PAGAR</text>
+    <text x="42" y="642" style="font:700 29px Inter,Arial;fill:#FFFFFF">$155.000 COP</text>
+    <rect x="24" y="708" width="342" height="54" rx="15" fill="#2F7D32"/>
+    <text x="130" y="741" class="button">Confirmar pago</text>
+  </g>
+
+  <!-- Row 3 -->
+  <text x="70" y="2074" class="screenLabel">07  CONFIRMACION</text>
+  <text x="560" y="2074" class="screenLabel">08  MI GRANJA</text>
+  <text x="1050" y="2074" class="screenLabel">09  PERFIL DE LOLA</text>
+
+  <!-- Screen 7 -->
+  <g transform="translate(70 2100)">
+    <use href="#phoneBase" width="390" height="844"/>
+    <circle cx="195" cy="168" r="58" fill="#E8F2E3"/>
+    <path d="M171 168L188 185L220 147" stroke="#2F7D32" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="271" class="h1">Bienvenido a tu granja!</text>
+    <text x="47" y="322" class="bodyDark">Lola la gallina ya es parte de tu</text>
+    <text x="105" y="344" class="bodyDark">experiencia SmartMuu.</text>
+    <rect x="24" y="390" width="342" height="114" rx="18" fill="#E8F2E3"/>
+    <text x="53" y="430" class="bodyDark">"Tu finca esta produciendo</text>
+    <text x="79" y="456" class="bodyDark">mientras tu trabajas."</text>
+    <text x="24" y="558" class="smallBold">PROXIMO PASO</text>
+    <text x="24" y="588" class="body">Conoce su perfil y monitorea</text>
+    <text x="24" y="610" class="body">su primera produccion.</text>
+    <rect x="24" y="661" width="342" height="54" rx="15" fill="#2F7D32"/>
+    <text x="100" y="694" class="button">Ver a Lola en Mi Granja</text>
+    <rect x="24" y="727" width="342" height="54" rx="15" fill="#FFFFFF" stroke="#CED7CE" stroke-width="2"/>
+    <text x="127" y="760" class="buttonDark">Seguir explorando</text>
+  </g>
+
+  <!-- Screen 8 -->
+  <g transform="translate(560 2100)">
+    <use href="#phoneBase" width="390" height="844"/>
+    <text x="24" y="86" class="h2">Mi Granja</text>
+    <circle cx="343" cy="78" r="19" fill="#E8F2E3"/>
+    <text x="24" y="133" class="screenLabel">GRANJERO NIVEL 1</text>
+    <rect x="24" y="154" width="342" height="12" rx="6" fill="#E8F2E3"/>
+    <rect x="24" y="154" width="92" height="12" rx="6" fill="#2F7D32"/>
+    <text x="24" y="190" class="small">120 / 1000 XP</text>
+    <rect x="24" y="220" width="162" height="82" rx="15" fill="#FAF8F0"/>
+    <rect x="204" y="220" width="162" height="82" rx="15" fill="#FAF8F0"/>
+    <text x="40" y="246" class="smallBold">PRODUCCION</text>
+    <text x="40" y="275" class="metric">0 huevos</text>
+    <text x="220" y="246" class="smallBold">GANANCIAS</text>
+    <text x="220" y="275" class="metric">$0</text>
+    <rect x="24" y="318" width="342" height="58" rx="15" fill="#E8F2E3"/>
+    <text x="42" y="344" class="smallBold">ESTADO GENERAL</text>
+    <text x="240" y="349" class="bodyDark">Saludable</text>
+    <text x="24" y="421" class="h2">Mis animales</text>
+    <rect x="24" y="449" width="342" height="188" rx="19" fill="#FFFFFF" stroke="#DFE3D9"/>
+    <rect x="42" y="468" width="74" height="74" rx="15" fill="#F8EBC4"/>
+    <text x="135" y="491" class="h2">Lola la gallina</text>
+    <text x="135" y="517" class="small">Nueva integrante</text>
+    <rect x="42" y="563" width="145" height="43" rx="11" fill="#FAF8F0"/>
+    <text x="55" y="589" class="small">Salud: Excelente</text>
+    <rect x="202" y="563" width="146" height="43" rx="11" fill="#2F7D32"/>
+    <text x="246" y="589" class="button">Ver perfil</text>
+    <text x="24" y="682" class="bodyDark">Tu primera produccion inicia pronto.</text>
+    <use href="#bottomNav" x="20" y="758" width="350" height="62"/>
+  </g>
+
+  <!-- Screen 9 -->
+  <g transform="translate(1050 2100)">
+    <use href="#phoneBase" width="390" height="844"/>
+    <use href="#back" x="22" y="68" width="24" height="24"/>
+    <text x="58" y="86" class="h2">Lola la gallina</text>
+    <rect x="24" y="113" width="342" height="136" rx="19" fill="#F8EBC4"/>
+    <rect x="42" y="131" width="110" height="99" rx="13" stroke="#CBAA41" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="171" y="158" class="smallBold">GALLINA PONEDORA</text>
+    <text x="171" y="184" class="h2">Lola</text>
+    <text x="171" y="213" class="bodyDark">Estado: Excelente</text>
+    <rect x="24" y="268" width="164" height="56" rx="12" fill="#FAF8F0"/>
+    <rect x="202" y="268" width="164" height="56" rx="12" fill="#FAF8F0"/>
+    <text x="37" y="291" class="smallBold">EDAD / PESO</text>
+    <text x="37" y="311" class="small">9 meses / 1.8 kg</text>
+    <text x="216" y="291" class="smallBold">PRODUCCION</text>
+    <text x="216" y="311" class="small">0 huevos</text>
+    <rect x="24" y="342" width="342" height="140" rx="17" fill="#173D31"/>
+    <rect x="40" y="359" width="51" height="22" rx="11" fill="#D74A3C"/>
+    <text x="53" y="374" style="font:700 10px Inter,Arial;fill:#FFFFFF">LIVE</text>
+    <text x="285" y="374" style="font:500 10px Inter,Arial;fill:#FFFFFF">09:41:23</text>
+    <rect x="45" y="399" width="299" height="52" rx="10" stroke="#607970" stroke-dasharray="7 5"/>
+    <text x="137" y="431" style="font:600 11px Inter,Arial;fill:#D8E5DD">CAMARA GALLINERO A</text>
+    <text x="24" y="522" class="smallBold">SENSORES</text>
+    <rect x="24" y="540" width="105" height="69" rx="12" fill="#FAF8F0"/>
+    <rect x="141" y="540" width="105" height="69" rx="12" fill="#FAF8F0"/>
+    <rect x="258" y="540" width="108" height="69" rx="12" fill="#FAF8F0"/>
+    <text x="36" y="564" class="smallBold">TEMP.</text>
+    <text x="36" y="590" class="bodyDark">24.8 C</text>
+    <text x="153" y="564" class="smallBold">HUMEDAD</text>
+    <text x="153" y="590" class="bodyDark">67%</text>
+    <text x="270" y="564" class="smallBold">ACTIVIDAD</text>
+    <text x="270" y="590" class="bodyDark">Alta</text>
+    <rect x="24" y="621" width="164" height="62" rx="12" fill="#FAF8F0"/>
+    <rect x="202" y="621" width="164" height="62" rx="12" fill="#FAF8F0"/>
+    <text x="38" y="646" class="smallBold">GPS</text>
+    <text x="38" y="668" class="small">Gallinero A</text>
+    <text x="216" y="646" class="smallBold">BATERIA</text>
+    <text x="216" y="668" class="small">86%</text>
+    <rect x="24" y="711" width="342" height="48" rx="14" fill="#2F7D32"/>
+    <text x="119" y="741" class="button">Escuchar audio</text>
+    <use href="#bottomNav" x="20" y="772" width="350" height="62"/>
+  </g>
+</svg>
